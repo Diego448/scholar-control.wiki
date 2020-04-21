@@ -1,1 +1,5 @@
-## Base de datos
+## Database
+### Fields
+* Name
+* Location
+* Phone number
