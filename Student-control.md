@@ -1,8 +1,8 @@
 ## Database
 ### Fields
 * Name
-** Firstname: string, required
-** Lastname: string, required
+  * Firstname: string, required
+  * Lastname: string, required
 * Location: string, required
 * Phone number: string, required, minlength=10, maxlength=10
 * Status: boolean, required
