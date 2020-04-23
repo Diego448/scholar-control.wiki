@@ -1,18 +1,30 @@
 ## Database
 ### Fields
 * Name
-* Location
-* Phone number
-* Status
+** Firstname: string, required
+** Lastname: string, required
+* Location: string, required
+* Phone number: string, required, minlength=10, maxlength=10
+* Status: boolean, required
 
 ## Functions
-* Add
-* Get
-* Update
+* Get all students
+* Get one student
+* Edit one student
+* Get status
+
+## Actions
+* Add student
+* Get all students
+* Get student
+* Update student
 
 ## URLs
-base/students
+* directory/students
+* add/student
+* edit/student
 
 ## Views
-* Consult
-* Add student
+* Student directory
+* Create student
+* Edit student
