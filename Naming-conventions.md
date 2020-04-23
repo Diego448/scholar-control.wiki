@@ -1,1 +1,1 @@
-Camel case
+All variables, function names and URLs will be named using snake case
