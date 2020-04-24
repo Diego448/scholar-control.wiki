@@ -3,6 +3,8 @@
 * Name: string required
 * Teacher: string required
 * Students: List 
+* Start: datetime required
+* End: datetime
 * Status: [SCHEDULED, STARTED, FINISHED, CANCELLED]
 
 ## Web app
